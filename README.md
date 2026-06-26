@@ -1,3 +1,43 @@
+# Merhaba, ben Servet Demir 👋
+
+Yazılım mühendisliği öğrencisiyim. Backend, frontend ve veritabanı teknolojileri üzerine kendimi geliştiriyorum. Özellikle Java Spring Boot, React, PostgreSQL ve REST API geliştirme konularında projeler yapıyorum.
+
+## 🚀 Üzerinde Çalıştığım Teknolojiler
+
+* Java
+* Spring Boot
+* React
+* Vite
+* PostgreSQL
+* REST API
+* Git & GitHub
+* HTML, CSS, JavaScript
+
+## 📌 Öne Çıkan Projelerim
+
+### Personel Takip Sistemi
+
+Personel Takip Sistemi; birim, personel, mesai ve maaş süreçlerini yönetmek için geliştirilmiş bir web uygulamasıdır.
+
+* Frontend: React, Vite, Axios, React Router
+* Backend: Java, Spring Boot, PostgreSQL, Spring Data JPA
+* Özellikler: Kullanıcı girişi, birim yönetimi, personel yönetimi, mesai takibi, dönem bazlı maaş özeti
+
+Frontend repository: [PTS-ui](https://github.com/Servet-Demir/PTS-ui)
+Backend repository: [PTS-api](https://github.com/Servet-Demir/PTS-api)
+
+## 🎯 Hedeflerim
+
+* Backend geliştirme alanında daha fazla proje üretmek
+* Spring Boot ve React bilgimi geliştirmek
+* Gerçek hayata yakın yazılım projeleri geliştirmek
+* Temiz kod, düzenli proje yapısı ve iyi dokümantasyon alışkanlığı kazanmak
+
+## 📫 İletişim
+
+GitHub üzerinden projelerimi inceleyebilir ve benimle iletişime geçebilirsiniz.
+
+
 ## 🛠️ Teknolojiler
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
