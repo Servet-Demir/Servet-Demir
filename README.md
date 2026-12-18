@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://servetdemir.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=560&lines=Java+%2B+Spring+Boot+ile+REST+API%27ler;React+ile+aray%C3%BCzler;Three.js+ile+3D+odalar+ve+avatarlar;Staj+ar%C4%B1yorum+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=560&lines=Java+%2B+Spring+Boot+ile+REST+API%27ler;React+ile+aray%C3%BCzler" alt="Typing SVG" />
   </a>
 </p>
 
