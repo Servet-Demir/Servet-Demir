@@ -17,9 +17,6 @@
 - 🎓 **OSTİM Teknik Üniversitesi**, Yazılım Mühendisliği 3. sınıf · GNO **3,60 / 4,00**
 - 💼 **ISSD Bilişim** stajı (Haziran–Temmuz 2026): Personel Takip Sistemi'nin API'si ve arayüzü
 - 🧪 **IPB Danışmanlık** iş yeri uygulaması: test verisi, doğrulama ve raporlama
-- 🧊 Son zamanlarda **Three.js** ile 3D odalar ve avatarlar üzerinde çalışıyorum
-- 🔎 **Staj arıyorum**: backend veya full-stack
-- 🌍 İngilizce **B2**
 
 ## 🛠️ Kullandığım Araçlar
 
